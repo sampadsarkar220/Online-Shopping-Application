@@ -35,3 +35,27 @@ Project planning and development in progress.
 
 ## Developed For
 Software Project Management Lab
+
+## User Registration Module
+
+This module allows new users to create an
+account in the Online Shopping Application.
+
+### Features
+
+1. User Full Name
+2. Email Address
+3. Mobile Number
+4. Password Creation
+5. Confirm Password
+6. Email Validation
+7. Secure User Authentication
+
+### Registration Process
+
+1. User opens the registration page.
+2. User enters personal details.
+3. System validates the information.
+4. System creates a new user account.
+5. User can log in using registered credentials.
+6. 
